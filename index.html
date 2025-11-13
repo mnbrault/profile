@@ -1,46 +1,517 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Commons Protocol - Protéger, tracer et valoriser les données génétiques marines</title>
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Quicksand:wght@300&display=swap" rel="stylesheet">  <title>Marty's profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="container">
-    <h1>Welcome to my world!</h1>
-    <img src="images/IMG_0913.jpg" class="image-circle">
-    <div class="card">
-      <h2>I'm Martin, I'm ecologist.</h2>
-      <p>I love to <strong>discover</strong> new places and being <strong>outdoor</strong>.
-       I always lived by the <strong>sea</strong>, It has been my playground for as long as I can remember.
-       Since I've finished my master, I've pledged to protect the <strong>Ocean</strong>.
-     Passionnate about nature, I been lucky to travel a lot and discovered different biomes.</p>
-   </div>
-   <div class="card">
-    <h2>It's time to give back..</h2>
-    <p>For the past two years I've been running around europe to <strong>learn</strong> innovative stuff, <strong>meet</strong> creative people and <strong>share</strong> experiences.
-    I'm doing my best to create a new framework for resilient development in symbioss with our environment.</p>
-    <p>6 month ago, I started <strong>Oikos project</strong>. Aiming to become social digital plateform which catalyse agricultural transition in the production and distribution system.
-    In the need for programmer skills I decided to join le wagon.</p>
-    <a href="https://www.linkedin.com/company/o%C3%AFkos/?viewAsMember=true">Discover Oikos</a>
-  </div>
-  <div class="card">
-    <h2>Being generous: Oyster House</h2>
-    <p>The OH is an Outdoor food and music festival in the south of Brittany, we are a group of friend who wanna share our livestyle and values.</p>
-    <a href="https://www.youtube.com/watch?v=q7QUmGeliN8">OH preview, ENJOY!</a>
-  </div>
-  <div><iframe src="https://giphy.com/embed/8OJdqYqN1Nii3UTD6l" width="480" height="360" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div>
-  <ul>
-  </a>
-</li><li>
-  <a href="https://www.linkedin.com/in/martin-demoustier-brault-903099106/">
-    <i class="fab fa-linkedin-in"></i> Linkedin
-  </a></li>
-  <li>  <a href="https://twitter.com/Mn_Brault">
-   <i class="fab fa-twitter"></i> Twitter
- </a>
-</li>
-</ul>
-</div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-text">OIKOS</span>
+      </div>
+      <div class="nav-links">
+        <a href="#documentation" class="nav-link">Documentation tech</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-background"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Protéger, tracer et valoriser les données génétiques marines.</h1>
+      <p class="hero-subtitle">
+        Le <strong>Ocean Commons Protocol (OCP)</strong> est une infrastructure cryptographique pour garantir
+        la souveraineté, la transparence et la juste redistribution des bénéfices issus des ressources
+        génétiques océaniques — dans l'esprit des protocoles BBNJ et Nagoya.
+      </p>
+      <div class="hero-cta">
+        <a href="#architecture" class="btn btn-primary">→ Découvrir l'architecture</a>
+        <a href="#community" class="btn btn-secondary">→ Rejoindre la communauté</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM SECTION -->
+  <section class="section problem-section">
+    <div class="container">
+      <h2 class="section-title">Un vide juridique et technologique qui mène au pillage génétique</h2>
+
+      <div class="cards-grid">
+        <div class="card fade-up">
+          <div class="card-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#2CA8B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 17L12 22L22 17" stroke="#2CA8B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 12L12 17L22 12" stroke="#2CA8B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Exploitation des bases ouvertes</h3>
+          <p class="card-text">
+            Les entreprises extraient librement des séquences génétiques, les modifient légèrement,
+            puis les brevettent — sans redistribution, comme documenté par <em>Science Advances</em>
+            (BASF = 47% des brevets de séquences marines).
+          </p>
+        </div>
+
+        <div class="card fade-up">
+          <div class="card-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke="#2CA8B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Aucun suivi numérique</h3>
+          <p class="card-text">
+            Pas de mécanisme global permettant de tracer qui télécharge, utilise, dérive ou modifie
+            un génome marin (lacune reconnue par BBNJ et Nagoya).
+          </p>
+        </div>
+
+        <div class="card fade-up">
+          <div class="card-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#2CA8B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Perte de souveraineté / pertes économiques</h3>
+          <p class="card-text">
+            90% des séquences brevetées ne mentionnent même pas la provenance géographique.
+            Les pays côtiers perdent royalties, souveraineté et opportunités biotech.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE SECTION -->
+  <section class="section value-section">
+    <div class="container">
+      <h2 class="section-title">OCP apporte un modèle de gouvernance et de protection moderne</h2>
+
+      <div class="split-content">
+        <div class="split-text">
+          <div class="value-item fade-up">
+            <div class="value-number">01</div>
+            <h3 class="value-title">Traçabilité instantanée</h3>
+            <p class="value-description">
+              Des génomes marins dès la collecte, via fingerprinting embarqué
+              (compatible Tara, Illumina).
+            </p>
+          </div>
+
+          <div class="value-item fade-up">
+            <div class="value-number">02</div>
+            <h3 class="value-title">Protection cryptographique</h3>
+            <p class="value-description">
+              ZK Proofs pour vérifier l'usage des données <strong>sans jamais révéler
+              les séquences</strong>.
+            </p>
+          </div>
+
+          <div class="value-item fade-up">
+            <div class="value-number">03</div>
+            <h3 class="value-title">Automatisation du partage des bénéfices</h3>
+            <p class="value-description">
+              Smart contracts et règles BBNJ intégrées.
+            </p>
+          </div>
+        </div>
+
+        <div class="split-visual">
+          <div class="visual-placeholder">
+            <svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="200" cy="200" r="150" stroke="#2CA8B3" stroke-width="2" stroke-dasharray="5 5" opacity="0.3"/>
+              <circle cx="200" cy="200" r="100" stroke="#2CA8B3" stroke-width="2" opacity="0.5"/>
+              <circle cx="200" cy="200" r="50" fill="#2CA8B3" opacity="0.8"/>
+              <text x="200" y="210" text-anchor="middle" fill="#F2F7F9" font-size="16" font-family="Inter">OCP Core</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURE SECTION -->
+  <section class="section architecture-section" id="architecture">
+    <div class="container">
+      <h2 class="section-title">L'architecture OCP</h2>
+      <p class="section-subtitle">Comment ça marche</p>
+
+      <div class="workflow">
+        <div class="workflow-step fade-up">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3 class="step-title">Collecte in situ</h3>
+            <p class="step-description">
+              Fingerprinting + géolocalisation ZK<br>
+              Compatible campagnes Tara (échantillons, extraction ADN embarquée)
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-arrow">→</div>
+
+        <div class="workflow-step fade-up">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3 class="step-title">Stockage distribué</h3>
+            <p class="step-description">
+              IPFS / Filecoin (hashing + immutabilité)<br>
+              Chiffrement + ZK pour usage open science sans fuite de données
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-arrow">→</div>
+
+        <div class="workflow-step fade-up">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3 class="step-title">Compute-over-Data (Bacalhau)</h3>
+            <p class="step-description">
+              Analyses bioinfo directement sur les données chiffrées<br>
+              Aucune copie locale, conformité scientifique & BBNJ
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-arrow">→</div>
+
+        <div class="workflow-step fade-up">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3 class="step-title">ZK Compliance Layer</h3>
+            <p class="step-description">
+              POC d'origine<br>
+              POC d'intégrité (anti-modification / anti-patent washing)
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-arrow">→</div>
+
+        <div class="workflow-step fade-up">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <h3 class="step-title">Smart contracts & royalties automatiques</h3>
+            <p class="step-description">
+              Lorsqu'un dataset contribue à un brevet ou une découverte<br>
+              Redistribution vers l'État côtier & MPA locales
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USE CASES SECTION -->
+  <section class="section use-cases-section">
+    <div class="container">
+      <h2 class="section-title">À qui s'adresse OCP ?</h2>
+
+      <div class="use-cases-grid">
+        <div class="use-case-card fade-up">
+          <div class="use-case-image">
+            <div class="image-placeholder" style="background: linear-gradient(135deg, #2CA8B3 0%, #031A27 100%);">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 21h18M3 7v1a3 3 0 003 3h0a3 3 0 003-3V7m0 0V5a2 2 0 012-2h2a2 2 0 012 2v2m0 0v1a3 3 0 003 3h0a3 3 0 003-3V7m0 0V5a2 2 0 00-2-2h-2a2 2 0 00-2 2v2" stroke="#F2F7F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="use-case-title">États côtiers</h3>
+          <p class="use-case-description">
+            Souveraineté génétique + traçabilité + royalties sur IP + pilotage scientifique national.
+          </p>
+        </div>
+
+        <div class="use-case-card fade-up">
+          <div class="use-case-image">
+            <div class="image-placeholder" style="background: linear-gradient(135deg, #2CA8B3 0%, #0D1A20 100%);">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" stroke="#F2F7F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="use-case-title">Instituts & programmes marins</h3>
+          <p class="use-case-description">
+            Tara, Ifremer, universités : sécuriser les données tout en restant open science.
+          </p>
+        </div>
+
+        <div class="use-case-card fade-up">
+          <div class="use-case-image">
+            <div class="image-placeholder" style="background: linear-gradient(135deg, #031A27 0%, #2CA8B3 100%);">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" stroke="#F2F7F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="use-case-title">Pharma / Biotech</h3>
+          <p class="use-case-description">
+            Accès légal, traçable, conforme Nagoya/BBNJ, avec preuve d'origine cryptographique.
+          </p>
+        </div>
+
+        <div class="use-case-card fade-up">
+          <div class="use-case-image">
+            <div class="image-placeholder" style="background: linear-gradient(135deg, #0D1A20 0%, #2CA8B3 100%);">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#F2F7F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="use-case-title">ONG et MPA</h3>
+          <p class="use-case-description">
+            Modèle économique durable basé sur les royalties & les crédits biodiversité (Oikos).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCIENCE & REFERENCES SECTION -->
+  <section class="section science-section" id="documentation">
+    <div class="container">
+      <h2 class="section-title">Fondé sur 15 ans de recherche & standards internationaux</h2>
+
+      <div class="references-grid">
+        <div class="reference-card fade-up">
+          <div class="reference-logo">
+            <div class="logo-circle">SA</div>
+          </div>
+          <h4 class="reference-title">Science Advances</h4>
+          <p class="reference-text">Corporate Control & MGRs (2018)</p>
+        </div>
+
+        <div class="reference-card fade-up">
+          <div class="reference-logo">
+            <div class="logo-circle">BBNJ</div>
+          </div>
+          <h4 class="reference-title">BBNJ Treaty</h4>
+          <p class="reference-text">Digital sequence information gap (2023)</p>
+        </div>
+
+        <div class="reference-card fade-up">
+          <div class="reference-logo">
+            <div class="logo-circle">TO</div>
+          </div>
+          <h4 class="reference-title">Tara Océan</h4>
+          <p class="reference-text">Collecte, séquençage, campagnes embarquées</p>
+        </div>
+
+        <div class="reference-card fade-up">
+          <div class="reference-logo">
+            <div class="logo-circle">NP</div>
+          </div>
+          <h4 class="reference-title">Nagoya Protocol</h4>
+          <p class="reference-text">Digital Loophole</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT SECTION -->
+  <section class="section impact-section">
+    <div class="container">
+      <h2 class="section-title">Un nouveau modèle économique pour la conservation</h2>
+
+      <div class="impact-metrics">
+        <div class="metric fade-up">
+          <div class="metric-number">84%</div>
+          <p class="metric-description">
+            Des brevets marins sont détenus par des entreprises étrangères
+            (<em>Science Advances</em>)
+          </p>
+        </div>
+
+        <div class="metric fade-up">
+          <div class="metric-number">25%</div>
+          <p class="metric-description">
+            De la biodiversité marine se trouve sur &lt;0,1% de la surface (coraux)
+            — mais 97% reste génétiquement inconnue
+          </p>
+        </div>
+
+        <div class="metric fade-up">
+          <div class="metric-number">11M km²</div>
+          <p class="metric-description">
+            La France possède 11 millions de km² d'espace maritime dont les données
+            ne sont pas protégées aujourd'hui
+          </p>
+        </div>
+      </div>
+
+      <div class="impact-conclusion">
+        <p class="conclusion-text">
+          Le Ocean Commons Protocol transforme cette vulnérabilité en <strong>atout stratégique</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP SECTION -->
+  <section class="section roadmap-section">
+    <div class="container">
+      <h2 class="section-title">Déploiement 2025–2027</h2>
+
+      <div class="timeline">
+        <div class="timeline-item fade-up">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">2026</div>
+            <h3 class="timeline-title">Pilote Tara</h3>
+            <p class="timeline-description">
+              Test embarqué : fingerprinting + IPFS + ZK.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-up">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">2026</div>
+            <h3 class="timeline-title">Région pilote (France / EU)</h3>
+            <p class="timeline-description">
+              Intégration BBNJ.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-up">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">2026–2027</div>
+            <h3 class="timeline-title">Lancement plateforme OCP</h3>
+            <p class="timeline-description">
+              Compute-over-data + royalties automatisées.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-up">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">2027</div>
+            <h3 class="timeline-title">Déploiement global</h3>
+            <p class="timeline-description">
+              Adoption par États côtiers / MPAs / consortiums marins.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA SECTION -->
+  <section class="section cta-section" id="community">
+    <div class="container">
+      <h2 class="section-title cta-title">Construisons la souveraineté génétique marine</h2>
+
+      <div class="cta-buttons">
+        <a href="#join" class="btn btn-large btn-primary">→ Rejoindre l'écosystème OCP</a>
+        <a href="#whitepaper" class="btn btn-large btn-secondary">→ Accéder au whitepaper</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4 class="footer-title">Oikos / OCP</h4>
+          <p class="footer-text">Ocean Commons Protocol</p>
+        </div>
+
+        <div class="footer-section">
+          <h4 class="footer-title">Contact</h4>
+          <p class="footer-text">
+            <a href="mailto:contact@oikos.org">contact@oikos.org</a>
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h4 class="footer-title">Ressources</h4>
+          <p class="footer-text">
+            <a href="#github">GitHub</a><br>
+            <a href="#docs">Documentation</a><br>
+            <a href="#privacy">Politique de données</a>
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h4 class="footer-title">Legal</h4>
+          <p class="footer-text disclaimer">
+            Disclaimer scientifique / juridique<br>
+            Référence Nagoya + BBNJ
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2025 Oikos - Ocean Commons Protocol. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Animations Script -->
+  <script>
+    // Intersection Observer for fade-up animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Nav background on scroll
+    window.addEventListener('scroll', () => {
+      const nav = document.querySelector('.nav');
+      if (window.scrollY > 100) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+  </script>
+
 </body>
 </html>
