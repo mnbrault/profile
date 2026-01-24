@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "title": "Martin Demoustier-Brault | Impact Strategist"
+  },
+  "hero": {
+    "name": "Martin Demoustier-Brault",
+    "tagline": "Impact Strategist | Innovation Océan & Climat | Web3 / DeSci / Impact Investing",
+    "location": "Carnac, Bretagne, France",
+    "phone": "+33 7 83 02 91 24",
+    "email": "martin.brault@icloud.com"
+  },
+  "nav": {
+    "about": "À propos",
+    "ocp": "OCP",
+    "experience": "Expérience",
+    "articles": "Articles",
+    "education": "Formation",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "Profil",
+    "content": "Stratège en innovation travaillant à l'intersection de la biodiversité, de l'action climatique et de la technologie. Avec une formation en théorie de la complexité, pensée systémique, économie et développement logiciel, je me concentre sur la création de nouveaux moyens de financer, gouverner et mettre à l'échelle la conservation en utilisant des infrastructures décentralisées, basées sur les données et automatisées. Mon expérience couvre les institutions publiques, les startups et les écosystèmes de recherche, avec un accent fort sur la conservation océanique et la conception de solutions qui connectent science, technologie, politique et finance."
+  },
+  "ocp": {
+    "title": "Ocean Commons Protocol",
+    "subtitle": "Architecture Technique : Pourquoi et Comment",
+    "why": {
+      "title": "🌊 Pourquoi ?",
+      "problem": {
+        "title": "Le Problème",
+        "text": "La France possède la 2ème Zone Économique Exclusive mondiale (11M km²), mais ses données génétiques marines sont librement téléchargeables via des bases publiques comme GenBank. Résultat : des entreprises étrangères les exploitent commercialement sans retombées pour les territoires d'origine. C'est de la biopiraterie numérique, et le Protocole de Nagoya ne s'applique pas aux données dématérialisées."
+      },
+      "consequence": {
+        "title": "La Conséquence",
+        "items": [
+          "€0 de revenus pour la France malgré un patrimoine génétique unique",
+          "95% des usages commerciaux non-tracés",
+          "Découverte scientifique ralentie (5-10 ans pour développer un médicament)",
+          "Aires Marines Protégées sans modèle économique viable"
+        ]
+      },
+      "opportunity": {
+        "title": "L'Opportunité Manquée",
+        "text": "Les données génétiques marines sont le pétrole du 21ème siècle : nouvelles molécules pharmaceutiques, enzymes industrielles, solutions au changement climatique. Mais sans protection ni valorisation, ce trésor reste inexploité."
+      }
+    },
+    "how": {
+      "title": "🔧 Comment ?",
+      "innovation": {
+        "title": "L'Innovation Clé : Compute-Over-Data",
+        "text": "Contrairement aux systèmes traditionnels où on télécharge les données pour les analyser, Ocean Commons Protocol inverse le paradigme : les données RESTENT dans le stockage décentralisé, et c'est le CODE d'analyse qui voyage VERS les données. Résultat : biopiraterie techniquement impossible."
+      },
+      "architecture": {
+        "title": "L'Architecture en 7 Phases"
+      },
+      "phases": [
+        {
+          "number": "1️⃣",
+          "title": "Collecte Terrain (Ocean Field Kit)",
+          "text": "Un kit portable (Raspberry Pi + capteurs + GPS + MinION) permet le séquençage ADN embarqué en mer. Chaque échantillon est géolocalisé avec précision (±0.5m) et enrichi de métadonnées environnementales (température, pH, salinité). Le tout selon le standard Darwin Core pour l'interopérabilité mondiale."
+        },
+        {
+          "number": "2️⃣",
+          "title": "Traitement Edge (Sur le terrain)",
+          "text": "Le Raspberry Pi génère automatiquement les métadonnées, calcule un hash cryptographique (SHA-256) pour l'intégrité, chiffre les données sensibles (AES-256-GCM), puis upload vers IPFS. Total : 10-20 secondes."
+        },
+        {
+          "number": "3️⃣",
+          "title": "Stockage Décentralisé (IPFS + Filecoin)",
+          "text": "Les données sont stockées de manière distribuée et content-addressable (CID). Impossible à censurer, impossible à perdre. Pinning automatique sur Filecoin garantit la persistance long-terme (180 jours minimum, renouvelable)."
+        },
+        {
+          "number": "4️⃣",
+          "title": "Traçabilité Blockchain (Base L2)",
+          "text": "Chaque échantillon est enregistré on-chain avec son CID, son hash, et une preuve zero-knowledge (Noir ZK circuits). Les smart contracts gèrent automatiquement les permissions d'accès et le benefit-sharing selon Nagoya (10-15% vers les AMPs sources). Gas ultra-faible : ~$0.20 par transaction."
+        },
+        {
+          "number": "5️⃣",
+          "title": "Compute-Over-Data (Bacalhau)",
+          "text": "Les chercheurs soumettent des jobs Docker qui s'exécutent DANS le réseau Bacalhau, directement sur les données IPFS. Ils reçoivent UNIQUEMENT les résultats d'analyse, jamais les données brutes. Sandboxing strict : pas d'accès réseau, pas d'écriture fichier (sauf /output). Chaque job est loggé on-chain pour audit."
+        },
+        {
+          "number": "6️⃣",
+          "title": "Pipeline Bioinformatique",
+          "text": "Assembly (Flye) → Annotation (Prokka) → Comparative genomics (BLAST, antiSMASH) → Extraction protéines → Préparation pour l'IA. Chaque étape produit un nouveau CID IPFS, traçable et versionné."
+        },
+        {
+          "number": "7️⃣",
+          "title": "IA & Drug Discovery",
+          "text": "AlphaFold 3 : Prédiction structure 3D (95% précision, 2-5 min, $0.50) • Virtual Screening : Docking de millions de molécules (AutoDock, Schrödinger) • RFdiffusion : Optimisation de novo des leads • ADMET Prediction : Propriétés drug-like, toxicité. Résultat : De l'océan au candidat-médicament en 18-24 MOIS (vs 5-10 ans traditionnellement)."
+        }
+      ]
+    },
+    "guarantees": {
+      "title": "💡 Les Garanties Techniques",
+      "security": {
+        "title": "Sécurité",
+        "items": [
+          "Zero data leaks : Les données ne quittent JAMAIS le stockage",
+          "Encryption at-rest (AES-256) et in-transit (TLS 1.3)",
+          "Zero-Knowledge proofs : Prouver sans révéler",
+          "Audit trail immuable sur blockchain"
+        ]
+      },
+      "performance": {
+        "title": "Performance",
+        "items": [
+          "Latency end-to-end : 10-20 secondes (collecte → blockchain)",
+          "Compute jobs : <5s de latence, 100+ jobs concurrents",
+          "AlphaFold : 2-5 min par protéine",
+          "Scalabilité horizontale (ajout de nœuds Bacalhau)"
+        ]
+      },
+      "interoperability": {
+        "title": "Interopérabilité",
+        "items": [
+          "Standards ouverts : Darwin Core, FASTA, GFF3, PDB, SDF",
+          "APIs REST + GraphQL pour intégration",
+          "Compatible avec NCBI, UniProt, GBIF"
+        ]
+      },
+      "economy": {
+        "title": "Économie",
+        "items": [
+          "Coût collecte+séquençage+upload : ~€100 par échantillon",
+          "Storage IPFS : €1-5/TB/an",
+          "Compute jobs : $0.10-0.5 par analyse",
+          "ROI : €100M-1Mds par médicament approuvé",
+          "Nagoya : 10-15% reversés automatiquement aux AMPs sources"
+        ]
+      }
+    },
+    "impact": {
+      "title": "🎯 Impact Systémique",
+      "text": "Ocean Commons Protocol n'est pas qu'une infrastructure technique : c'est le maillon manquant qui rend la biodiversité marine économiquement valorisable SANS la compromettre. En combinant blockchain (traçabilité), IPFS (souveraineté des données), compute-over-data (anti-biopiraterie), et IA (accélération découvertes), nous créons pour la première fois un modèle où la CONSERVATION génère des REVENUS.",
+      "result": "Résultat : Les Aires Marines Protégées deviennent rentables. La recherche accélère de 100x. Les communautés côtières bénéficient directement. Et l'océan cesse d'être exploité pour devenir un partenaire économique de l'humanité."
+    }
+  },
+  "experience": {
+    "title": "Expérience Professionnelle",
+    "items": [
+      {
+        "role": "Fondateur",
+        "company": "Ocean Commons Protocol",
+        "period": "Avril 2024 - Présent",
+        "description": "Conception d'infrastructures ouvertes et souveraines pour la gouvernance des données génétiques marines. Projet exploratoire à l'intersection de la science ouverte, du droit international (Protocole de Nagoya, Traité BBNJ), des technologies Web3 (IPFS, preuves à divulgation nulle, smart contracts) et de la diplomatie environnementale.",
+        "bullets": [
+          "Conception de l'architecture technique intégrant blockchain, preuves à divulgation nulle et standards de données biologiques",
+          "Partenariats stratégiques sécurisés : Lettre d'intention de la Fondation Tara Océan, discussions de partenariat avec Plastic Odyssey et Basecamp Research",
+          "Développement de plans d'affaires et pitchs auprès de financeurs EU Horizon et investisseurs privés (Lettre d'intention de 147K€)",
+          "Coordination des parties prenantes à travers le gouvernement (Territoires Antarctiques Français), institutions de recherche, partenaires technologiques et ONG"
+        ]
+      },
+      {
+        "role": "Consultant Innovation & Gestionnaire de Fonds DAO",
+        "company": "Oïkos.io",
+        "period": "Juin 2019 - Présent",
+        "description": "Conseil aux organisations sur les technologies émergentes, modèles économiques et partenariats stratégiques. Repérage et évaluation de projets Web3 à fort impact traitant du climat, de la biodiversité et des défis sociaux. Fondation d'une coopérative numérique connectant l'agriculture régénérative aux marchés du carbone et de la biodiversité.",
+        "bullets": [
+          "Identification et soutien d'initiatives Web3 alignées avec la mission intégrant tokenomics, gouvernance et infrastructure on-chain",
+          "Conception de stratégies combinant pensée systémique avec expérience pratique en science, Web3 et innovation climatique",
+          "Évaluation de 100+ projets, contribution à la stratégie de trésorerie, due diligence et soutien au portefeuille"
+        ]
+      },
+      {
+        "role": "Fondateur & Président de Festival",
+        "company": "Oyster House / TRMG",
+        "period": "Mai 2018 - Présent",
+        "description": "Création d'un festival de musique et gastronomie en plein air dans le Sud de la Bretagne célébrant la culture océanique, les producteurs locaux et la conservation marine. Bâti sur la conviction que l'art est un outil puissant pour changer les perceptions et inspirer des comportements durables.",
+        "bullets": [
+          "Croissance du festival à plus de 1 800 participants annuels sur 7 ans",
+          "Coordination de plus de 20 organisations partenaires (gouvernement, ONG, institutions de recherche, sponsors corporatifs)",
+          "Atteinte de la viabilité financière dès la troisième année grâce à des modèles de partenariat et de financement innovants"
+        ]
+      },
+      {
+        "role": "Assistant Parlementaire",
+        "company": "Assemblée Nationale Française",
+        "period": "Décembre 2023 - Avril 2024",
+        "description": "Focus sur la stratégie en conservation, pêcheries et énergie offshore pendant un moment pivot dans la définition de la stratégie maritime nationale de la France.",
+        "bullets": [
+          "Préparation de notes d'analyse législative et de notes de discours pour les procédures parlementaires",
+          "Coordination de consultations avec les parties prenantes à travers les ministères gouvernementaux, l'industrie et les institutions de recherche",
+          "Structuration des discussions parlementaires sur la protection de la biodiversité marine et le développement maritime durable"
+        ]
+      },
+      {
+        "role": "Membre de l'Équipe Initiale",
+        "company": "Plastic Odyssey Expedition",
+        "period": "Août 2018 - Mai 2019",
+        "description": "Contribution à la mission de Plastic Odyssey de promouvoir le recyclage et les solutions d'économie circulaire luttant contre la pollution plastique et la pauvreté dans le monde."
+      },
+      {
+        "role": "Coordinateur d'Événements Sportifs",
+        "company": "Safran IMOCA Team",
+        "period": "Octobre 2012 - Novembre 2014",
+        "description": "Soutien à l'équipe Safran IMOCA pendant les prestigieux événements de voile offshore tels que la Route du Rhum, la transat Jacques Vabre et le Vendée Globe. Gestion de la coordination logistique, relations avec les sponsors et promotion de la marque sur site."
+      }
+    ]
+  },
+  "education": {
+    "title": "Formation",
+    "items": [
+      {
+        "degree": "Master of Science in Holistic Science",
+        "school": "Schumacher College / University of Plymouth, UK",
+        "period": "2016-2017",
+        "focus": "Focus : Systèmes Terrestres, Biologie, Systèmes Complexes, Pensée Systémique"
+      },
+      {
+        "degree": "Bachelor of Science in Economics",
+        "school": "Solvay Brussels School of Economics and Management, Belgium",
+        "period": "2012-2015"
+      }
+    ],
+    "training": {
+      "title": "Formation Complémentaire",
+      "items": [
+        "DeSci Edu Course - Molecule & BIO (2025)",
+        "Le Wagon 9-week Full-Stack Coding Bootcamp (2020)",
+        "Ticket for Change Incubator Program (2020)",
+        "Introduction to the Arctic: Climate"
+      ]
+    }
+  },
+  "skills": {
+    "title": "Compétences & Expertise",
+    "items": [
+      "Innovation Stratégique",
+      "Développement de Projets",
+      "Développement de Partenariats",
+      "Coordination des Parties Prenantes",
+      "Conservation Océanique",
+      "Biodiversité Marine",
+      "Finance Climatique",
+      "Conseil en Politiques",
+      "Technologies Web3",
+      "Blockchain",
+      "DeSci",
+      "Pensée Systémique",
+      "Impact Investing",
+      "Rédaction de Subventions",
+      "Planification d'Affaires",
+      "Gouvernance Environnementale"
+    ]
+  },
+  "languages": {
+    "title": "Langues",
+    "items": [
+      "Français (Natif)",
+      "Anglais (Courant)",
+      "Espagnol (Professionnel)",
+      "Portugais (Professionnel)"
+    ]
+  },
+  "articles": {
+    "title": "Articles",
+    "items": [
+      {
+        "title": "Pendant que le dollar se tokenise, l'euro se bureaucratise",
+        "excerpt": "Pendant que les États-Unis transforment leur dette en infrastructure mondiale, la BCE défend un ordre monétaire conçu pour le XXᵉ siècle.",
+        "date": "Oct 2025"
+      },
+      {
+        "title": "L'Empire du code : comment l'Amérique transforme sa dette en pouvoir",
+        "excerpt": "Sous Trump, le dollar s'est réinventé en réseau planétaire — une révolution silencieuse à la croisée de la finance, de la technologie et de la géopolitique.",
+        "date": "Oct 2025"
+      },
+      {
+        "title": "Why Capital No Longer Builds the Future — and How Science Can Rise Again",
+        "excerpt": "From patrons to protocols: reclaiming the soul of scientific progress in an age of inequality, institutional drift, and technological disruption.",
+        "date": "Juin 2025"
+      },
+      {
+        "title": "Quand la nature parle : eDNA, satellites, capteurs et blockchain pour demander justice écologique",
+        "excerpt": "Vers une nouvelle infrastructure de preuve pour évaluer et réparer les impacts humains sur le vivant.",
+        "date": "Avr 2025"
+      },
+      {
+        "title": "Genomic Plundering of the Oceans: Towards a Technological and Legal Revolution",
+        "excerpt": "The ocean is a vast, largely unexplored frontier teeming with genetic resources that could revolutionize medicine, biotechnology, and conservation.",
+        "date": "Fév 2025"
+      },
+      {
+        "title": "Le Pillage Génomique des Océans : Vers une Révolution Technologique et Juridique",
+        "excerpt": "L'immense richesse d'informations génétiques présentes dans les océans offre un potentiel considérable pour la médecine, la biotechnologie et la conservation.",
+        "date": "Fév 2025"
+      },
+      {
+        "title": "Public Greats",
+        "excerpt": "Making Public Goods Great and how can we measure Impact: In the heart of any thriving city, there exists a myriad of public goods that shape our daily lives.",
+        "date": "Sep 2023"
+      },
+      {
+        "title": "Biodiversity Credits: A Beginner's Guide to a Nature-Positive Economic Model",
+        "excerpt": "As we face growing environmental challenges, it's essential to explore innovative solutions that protect our planet's biodiversity.",
+        "date": "Avr 2023"
+      },
+      {
+        "title": "Unleashing the Power of Nature-Based Currency: A Path to Sustainable Growth and Empowerment",
+        "excerpt": "The world is grappling with the challenges posed by climate change and environmental degradation. Despite our best efforts, traditional approaches have fallen short.",
+        "date": "Avr 2023"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact"
+  },
+  "social": {
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter"
+  },
+  "footer": {
+    "text": "© 2025 Martin Demoustier-Brault"
+  }
+}

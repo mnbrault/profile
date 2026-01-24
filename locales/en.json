@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "title": "Martin Demoustier-Brault | Impact Strategist"
+  },
+  "hero": {
+    "name": "Martin Demoustier-Brault",
+    "tagline": "Impact Strategist | Ocean & Climate Innovation | Web3, DeSci & Impact Investing",
+    "location": "Carnac, Bretagne, France",
+    "phone": "+33 7 83 02 91 24",
+    "email": "martin.brault@icloud.com"
+  },
+  "nav": {
+    "about": "About",
+    "ocp": "OCP",
+    "experience": "Experience",
+    "articles": "Articles",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "Profile",
+    "content": "Innovation strategist working at the intersection of biodiversity, climate action, and technology. With a background in complexity theory, systems thinking, economics, and software development, I focus on creating new ways to fund, govern, and scale conservation using decentralized, data-driven, and automated infrastructures. Experience spans public institutions, startups, and research ecosystems, with strong emphasis on ocean conservation and designing solutions that connect science, technology, policy, and finance."
+  },
+  "ocp": {
+    "title": "Ocean Commons Protocol",
+    "subtitle": "Technical Architecture: Why and How",
+    "why": {
+      "title": "🌊 Why?",
+      "problem": {
+        "title": "The Problem",
+        "text": "France has the world's 2nd largest Exclusive Economic Zone (11M km²), but its marine genetic data is freely downloadable via public databases like GenBank. Result: foreign companies exploit it commercially without benefits for source territories. This is digital biopiracy, and the Nagoya Protocol does not apply to dematerialized data."
+      },
+      "consequence": {
+        "title": "The Consequence",
+        "items": [
+          "€0 revenue for France despite unique genetic heritage",
+          "95% of commercial uses untracked",
+          "Scientific discovery slowed (5-10 years to develop a drug)",
+          "Marine Protected Areas without viable economic model"
+        ]
+      },
+      "opportunity": {
+        "title": "The Missed Opportunity",
+        "text": "Marine genetic data is the oil of the 21st century: new pharmaceutical molecules, industrial enzymes, solutions to climate change. But without protection or valorization, this treasure remains unexploited."
+      }
+    },
+    "how": {
+      "title": "🔧 How?",
+      "innovation": {
+        "title": "Key Innovation: Compute-Over-Data",
+        "text": "Unlike traditional systems where data is downloaded for analysis, Ocean Commons Protocol reverses the paradigm: data STAYS in decentralized storage, and it's the ANALYSIS CODE that travels TO the data. Result: biopiracy technically impossible."
+      },
+      "architecture": {
+        "title": "The Architecture in 7 Phases"
+      },
+      "phases": [
+        {
+          "number": "1️⃣",
+          "title": "Field Collection (Ocean Field Kit)",
+          "text": "A portable kit (Raspberry Pi + sensors + GPS + MinION) enables onboard DNA sequencing at sea. Each sample is precisely geolocated (±0.5m) and enriched with environmental metadata (temperature, pH, salinity). All according to Darwin Core standard for global interoperability."
+        },
+        {
+          "number": "2️⃣",
+          "title": "Edge Processing (In the field)",
+          "text": "The Raspberry Pi automatically generates metadata, calculates a cryptographic hash (SHA-256) for integrity, encrypts sensitive data (AES-256-GCM), then uploads to IPFS. Total: 10-20 seconds."
+        },
+        {
+          "number": "3️⃣",
+          "title": "Decentralized Storage (IPFS + Filecoin)",
+          "text": "Data is stored in a distributed and content-addressable manner (CID). Impossible to censor, impossible to lose. Automatic pinning on Filecoin guarantees long-term persistence (minimum 180 days, renewable)."
+        },
+        {
+          "number": "4️⃣",
+          "title": "Blockchain Traceability (Base L2)",
+          "text": "Each sample is recorded on-chain with its CID, hash, and a zero-knowledge proof (Noir ZK circuits). Smart contracts automatically manage access permissions and benefit-sharing according to Nagoya (10-15% to source MPAs). Ultra-low gas: ~$0.20 per transaction."
+        },
+        {
+          "number": "5️⃣",
+          "title": "Compute-Over-Data (Bacalhau)",
+          "text": "Researchers submit Docker jobs that execute WITHIN the Bacalhau network, directly on IPFS data. They receive ONLY analysis results, never raw data. Strict sandboxing: no network access, no file writing (except /output). Each job is logged on-chain for audit."
+        },
+        {
+          "number": "6️⃣",
+          "title": "Bioinformatics Pipeline",
+          "text": "Assembly (Flye) → Annotation (Prokka) → Comparative genomics (BLAST, antiSMASH) → Protein extraction → Preparation for AI. Each step produces a new IPFS CID, traceable and versioned."
+        },
+        {
+          "number": "7️⃣",
+          "title": "AI & Drug Discovery",
+          "text": "AlphaFold 3: 3D structure prediction (95% accuracy, 2-5 min, $0.50) • Virtual Screening: Docking millions of molecules (AutoDock, Schrödinger) • RFdiffusion: De novo lead optimization • ADMET Prediction: Drug-like properties, toxicity. Result: From ocean to drug candidate in 18-24 MONTHS (vs 5-10 years traditionally)."
+        }
+      ]
+    },
+    "guarantees": {
+      "title": "💡 Technical Guarantees",
+      "security": {
+        "title": "Security",
+        "items": [
+          "Zero data leaks: Data NEVER leaves storage",
+          "Encryption at-rest (AES-256) and in-transit (TLS 1.3)",
+          "Zero-Knowledge proofs: Prove without revealing",
+          "Immutable audit trail on blockchain"
+        ]
+      },
+      "performance": {
+        "title": "Performance",
+        "items": [
+          "End-to-end latency: 10-20 seconds (collection → blockchain)",
+          "Compute jobs: <5s latency, 100+ concurrent jobs",
+          "AlphaFold: 2-5 min per protein",
+          "Horizontal scalability (adding Bacalhau nodes)"
+        ]
+      },
+      "interoperability": {
+        "title": "Interoperability",
+        "items": [
+          "Open standards: Darwin Core, FASTA, GFF3, PDB, SDF",
+          "REST + GraphQL APIs for integration",
+          "Compatible with NCBI, UniProt, GBIF"
+        ]
+      },
+      "economy": {
+        "title": "Economy",
+        "items": [
+          "Collection+sequencing+upload cost: ~€100 per sample",
+          "IPFS storage: €1-5/TB/year",
+          "Compute jobs: $0.10-0.5 per analysis",
+          "ROI: €100M-1B per approved drug",
+          "Nagoya: 10-15% automatically returned to source MPAs"
+        ]
+      }
+    },
+    "impact": {
+      "title": "🎯 Systemic Impact",
+      "text": "Ocean Commons Protocol is not just a technical infrastructure: it's the missing link that makes marine biodiversity economically valuable WITHOUT compromising it. By combining blockchain (traceability), IPFS (data sovereignty), compute-over-data (anti-biopiracy), and AI (discovery acceleration), we create for the first time a model where CONSERVATION generates REVENUE.",
+      "result": "Result: Marine Protected Areas become profitable. Research accelerates 100x. Coastal communities benefit directly. And the ocean stops being exploited to become humanity's economic partner."
+    }
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "items": [
+      {
+        "role": "Founder",
+        "company": "Ocean Commons Protocol",
+        "period": "April 2020 - Present",
+        "description": "Designing open and sovereign infrastructure for governance of marine genetic data. Exploratory project at intersection of open science, international law (Nagoya Protocol, BBNJ Treaty), Web3 technologies (IPFS, zero-knowledge proofs, smart contracts), and environmental diplomacy.",
+        "bullets": [
+          "Designed technical architecture integrating blockchain, zero-knowledge proofs, and biological data standards",
+          "Secured strategic partnerships: Letter of Intent from Fondation Tara Océan, partnership discussions with Plastic Odyssey and Basecamp Research",
+          "Developed business plans and pitched to EU Horizon funders and private investors (€147K Letter of Intent)",
+          "Coordinated stakeholders across government (French Antarctic Territories), research institutions, technology partners, and NGOs"
+        ]
+      },
+      {
+        "role": "Innovation Consultant & DAO Fund Manager",
+        "company": "Oïkos.io",
+        "period": "June 2019 - Present",
+        "description": "Advise organizations on emerging technologies, business models, and strategic partnerships. Scout and evaluate high-impact Web3 projects tackling climate, biodiversity, and social challenges. Founded digital cooperative connecting regenerative agriculture to carbon and biodiversity markets.",
+        "bullets": [
+          "Identify and support mission-aligned Web3 initiatives integrating tokenomics, governance, and on-chain infrastructure",
+          "Design strategies combining systems thinking with hands-on experience in science, Web3, and climate innovation",
+          "Evaluated 100+ projects, contributed to treasury strategy, due diligence, and portfolio support"
+        ]
+      },
+      {
+        "role": "Music Festival Founder & President",
+        "company": "Oyster House / TRMG",
+        "period": "May 2018 - Present",
+        "description": "Created outdoor food and music festival in South Brittany celebrating ocean culture, local producers, and marine conservation. Built on belief that art is powerful tool to shift perception and inspire sustainable behaviors.",
+        "bullets": [
+          "Grew festival to 1,800+ annual participants over 7 years",
+          "Coordinated 20+ partner organizations (government, NGOs, research institutions, corporate sponsors)",
+          "Achieved financial sustainability by year three through innovative partnership and funding models"
+        ]
+      },
+      {
+        "role": "Parliamentary Assistant",
+        "company": "French National Assembly",
+        "period": "December 2023 - April 2024",
+        "description": "Focused on strategy in conservation, fisheries, and offshore energy during pivotal moment in defining France's national maritime strategy.",
+        "bullets": [
+          "Prepared legislative analysis briefs and speaking notes for parliamentary proceedings",
+          "Coordinated stakeholder consultations across government ministries, industry, and research institutions",
+          "Structured parliamentary discussions on marine biodiversity protection and sustainable maritime development"
+        ]
+      },
+      {
+        "role": "Early Team Member",
+        "company": "Plastic Odyssey Expedition",
+        "period": "August 2018 - May 2019",
+        "description": "Contributed to Plastic Odyssey's mission to promote recycling and circular economy solutions fighting plastic pollution and poverty worldwide."
+      },
+      {
+        "role": "Sports Events Coordinator",
+        "company": "Safran IMOCA Team",
+        "period": "October 2012 - November 2014",
+        "description": "Supported Safran IMOCA team during prestigious offshore sailing events such as the Route du Rhum, the transat Jacques Vabre and the Vendée Globe. Managed logistics coordination, sponsor relations, and on-site brand promotion."
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "degree": "Master of Science in Holistic Science",
+        "school": "Schumacher College / University of Plymouth, UK",
+        "period": "2016-2017",
+        "focus": "Focus: Earth Systems, Biology, Complex Systems, Systems Thinking"
+      },
+      {
+        "degree": "Bachelor of Science in Economics",
+        "school": "Solvay Brussels School of Economics and Management, Belgium",
+        "period": "2012-2015"
+      }
+    ],
+    "training": {
+      "title": "Additional Training",
+      "items": [
+        "DeSci Edu Course - Molecule & BIO (2025)",
+        "Le Wagon 9-week Full-Stack Coding Bootcamp (2020)",
+        "Ticket for Change Incubator Program (2020)",
+        "Introduction to the Arctic: Climate"
+      ]
+    }
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "items": [
+      "Strategic Innovation",
+      "Project Development",
+      "Partnership Development",
+      "Stakeholder Coordination",
+      "Ocean Conservation",
+      "Marine Biodiversity",
+      "Climate Finance",
+      "Policy Advisory",
+      "Web3 Technologies",
+      "Blockchain",
+      "DeSci",
+      "Systems Thinking",
+      "Impact Investing",
+      "Grant Writing",
+      "Business Planning",
+      "Environmental Governance"
+    ]
+  },
+  "languages": {
+    "title": "Languages",
+    "items": [
+      "French (Native)",
+      "English (Fluent)",
+      "Spanish (Working Knowledge)",
+      "Portuguese (Working Knowledge)"
+    ]
+  },
+  "articles": {
+    "title": "Articles",
+    "items": [
+      {
+        "title": "Pendant que le dollar se tokenise, l'euro se bureaucratise",
+        "excerpt": "Pendant que les États-Unis transforment leur dette en infrastructure mondiale, la BCE défend un ordre monétaire conçu pour le XXᵉ siècle.",
+        "date": "Oct 2025"
+      },
+      {
+        "title": "L'Empire du code : comment l'Amérique transforme sa dette en pouvoir",
+        "excerpt": "Sous Trump, le dollar s'est réinventé en réseau planétaire — une révolution silencieuse à la croisée de la finance, de la technologie et de la géopolitique.",
+        "date": "Oct 2025"
+      },
+      {
+        "title": "Why Capital No Longer Builds the Future — and How Science Can Rise Again",
+        "excerpt": "From patrons to protocols: reclaiming the soul of scientific progress in an age of inequality, institutional drift, and technological disruption.",
+        "date": "Jun 2025"
+      },
+      {
+        "title": "Quand la nature parle : eDNA, satellites, capteurs et blockchain pour demander justice écologique",
+        "excerpt": "Vers une nouvelle infrastructure de preuve pour évaluer et réparer les impacts humains sur le vivant.",
+        "date": "Apr 2025"
+      },
+      {
+        "title": "Genomic Plundering of the Oceans: Towards a Technological and Legal Revolution",
+        "excerpt": "The ocean is a vast, largely unexplored frontier teeming with genetic resources that could revolutionize medicine, biotechnology, and conservation.",
+        "date": "Feb 2025"
+      },
+      {
+        "title": "Le Pillage Génomique des Océans : Vers une Révolution Technologique et Juridique",
+        "excerpt": "L'immense richesse d'informations génétiques présentes dans les océans offre un potentiel considérable pour la médecine, la biotechnologie et la conservation.",
+        "date": "Feb 2025"
+      },
+      {
+        "title": "Public Greats",
+        "excerpt": "Making Public Goods Great and how can we measure Impact: In the heart of any thriving city, there exists a myriad of public goods that shape our daily lives.",
+        "date": "Sep 2023"
+      },
+      {
+        "title": "Biodiversity Credits: A Beginner's Guide to a Nature-Positive Economic Model",
+        "excerpt": "As we face growing environmental challenges, it's essential to explore innovative solutions that protect our planet's biodiversity.",
+        "date": "Apr 2023"
+      },
+      {
+        "title": "Unleashing the Power of Nature-Based Currency: A Path to Sustainable Growth and Empowerment",
+        "excerpt": "The world is grappling with the challenges posed by climate change and environmental degradation. Despite our best efforts, traditional approaches have fallen short.",
+        "date": "Apr 2023"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact"
+  },
+  "social": {
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter"
+  },
+  "footer": {
+    "text": "© 2025 Martin Demoustier-Brault"
+  }
+}

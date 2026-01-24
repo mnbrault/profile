@@ -1,46 +1,650 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Martin Demoustier-Brault - Impact Strategist | Ocean & Climate Innovation">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Quicksand:wght@300&display=swap" rel="stylesheet">  <title>Marty's profile</title>
+  <title data-i18n="meta.title">Martin Demoustier-Brault | Impact Strategist</title>
 </head>
 <body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#hero" class="logo" data-i18n="hero.name">Martin Demoustier-Brault</a>
+      <nav class="nav">
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#ocp" class="nav-link" data-i18n="nav.ocp">OCP</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a>
+        <a href="#articles" class="nav-link" data-i18n="nav.articles">Articles</a>
+        <a href="#education" class="nav-link" data-i18n="nav.education">Education</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+        <button id="language-switcher" class="lang-btn" aria-label="Switch language">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
   <div class="container">
-    <h1>Welcome to my world!</h1>
-    <img src="images/IMG_0913.jpg" class="image-circle">
-    <div class="card">
-      <h2>I'm Martin, I'm ecologist.</h2>
-      <p>I love to <strong>discover</strong> new places and being <strong>outdoor</strong>.
-       I always lived by the <strong>sea</strong>, It has been my playground for as long as I can remember.
-       Since I've finished my master, I've pledged to protect the <strong>Ocean</strong>.
-     Passionnate about nature, I been lucky to travel a lot and discovered different biomes.</p>
+      <h1 class="hero-name" data-i18n="hero.name">Martin Demoustier-Brault</h1>
+      <p class="hero-title" data-i18n="hero.tagline">Impact Strategist | Ocean & Climate Innovation | Web3, DeSci & Impact Investing</p>
+      <div class="hero-contact">
+        <span data-i18n="hero.location">Carnac, Bretagne, France</span>
+        <span class="separator">|</span>
+        <a href="tel:+33783029124" data-i18n="hero.phone">+33 7 83 02 91 24</a>
+        <span class="separator">|</span>
+        <a href="mailto:martin.brault@icloud.com" data-i18n="hero.email">martin.brault@icloud.com</a>
+      </div>
    </div>
-   <div class="card">
-    <h2>It's time to give back..</h2>
-    <p>For the past two years I've been running around europe to <strong>learn</strong> innovative stuff, <strong>meet</strong> creative people and <strong>share</strong> experiences.
-    I'm doing my best to create a new framework for resilient development in symbioss with our environment.</p>
-    <p>6 month ago, I started <strong>Oikos project</strong>. Aiming to become social digital plateform which catalyse agricultural transition in the production and distribution system.
-    In the need for programmer skills I decided to join le wagon.</p>
-    <a href="https://www.linkedin.com/company/o%C3%AFkos/?viewAsMember=true">Discover Oikos</a>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-heading" data-i18n="about.title">Profile</h2>
+      <p class="about-text" data-i18n="about.content">Innovation strategist working at the intersection of biodiversity, climate action, and technology.</p>
+    </div>
+  </section>
+
+  <!-- Ocean Commons Protocol -->
+  <section class="section section-ocp" id="ocp">
+    <div class="container">
+      <div class="ocp-header">
+        <h2 class="ocp-title" data-i18n="ocp.title">Ocean Commons Protocol</h2>
+        <p class="ocp-subtitle" data-i18n="ocp.subtitle">Architecture Technique : Pourquoi et Comment</p>
+      </div>
+
+      <!-- Why -->
+      <div class="ocp-section">
+        <h3 class="ocp-section-title" data-i18n="ocp.why.title">🌊 Pourquoi ?</h3>
+        
+        <div class="ocp-problem">
+          <h4 class="ocp-problem-title" data-i18n="ocp.why.problem.title">Le Problème</h4>
+          <p class="ocp-problem-text" data-i18n="ocp.why.problem.text">La France possède la 2ème Zone Économique Exclusive mondiale (11M km²), mais ses données génétiques marines sont librement téléchargeables via des bases publiques comme GenBank. Résultat : des entreprises étrangères les exploitent commercialement sans retombées pour les territoires d'origine. C'est de la biopiraterie numérique, et le Protocole de Nagoya ne s'applique pas aux données dématérialisées.</p>
+        </div>
+
+        <div class="ocp-consequence">
+          <h4 class="ocp-consequence-title" data-i18n="ocp.why.consequence.title">La Conséquence</h4>
+          <ul class="ocp-list">
+            <li data-i18n="ocp.why.consequence.items.0">€0 de revenus pour la France malgré un patrimoine génétique unique</li>
+            <li data-i18n="ocp.why.consequence.items.1">95% des usages commerciaux non-tracés</li>
+            <li data-i18n="ocp.why.consequence.items.2">Découverte scientifique ralentie (5-10 ans pour développer un médicament)</li>
+            <li data-i18n="ocp.why.consequence.items.3">Aires Marines Protégées sans modèle économique viable</li>
+          </ul>
+        </div>
+
+        <div class="ocp-opportunity">
+          <h4 class="ocp-opportunity-title" data-i18n="ocp.why.opportunity.title">L'Opportunité Manquée</h4>
+          <p class="ocp-opportunity-text" data-i18n="ocp.why.opportunity.text">Les données génétiques marines sont le pétrole du 21ème siècle : nouvelles molécules pharmaceutiques, enzymes industrielles, solutions au changement climatique. Mais sans protection ni valorisation, ce trésor reste inexploité.</p>
+        </div>
+      </div>
+
+      <!-- How -->
+      <div class="ocp-section">
+        <h3 class="ocp-section-title" data-i18n="ocp.how.title">🔧 Comment ?</h3>
+        
+        <div class="ocp-innovation">
+          <h4 class="ocp-innovation-title" data-i18n="ocp.how.innovation.title">L'Innovation Clé : Compute-Over-Data</h4>
+          <p class="ocp-innovation-text" data-i18n="ocp.how.innovation.text">Contrairement aux systèmes traditionnels où on télécharge les données pour les analyser, Ocean Commons Protocol inverse le paradigme : les données RESTENT dans le stockage décentralisé, et c'est le CODE d'analyse qui voyage VERS les données. Résultat : biopiraterie techniquement impossible.</p>
+        </div>
+
+        <div class="ocp-architecture">
+          <h4 class="ocp-architecture-title" data-i18n="ocp.how.architecture.title">L'Architecture en 7 Phases</h4>
+          
+          <div class="ocp-phases">
+            <div class="ocp-phase">
+              <span class="ocp-phase-number" data-i18n="ocp.how.phases.0.number">1️⃣</span>
+              <div class="ocp-phase-content">
+                <h5 class="ocp-phase-title" data-i18n="ocp.how.phases.0.title">Collecte Terrain (Ocean Field Kit)</h5>
+                <p class="ocp-phase-text" data-i18n="ocp.how.phases.0.text">Un kit portable (Raspberry Pi + capteurs + GPS + MinION) permet le séquençage ADN embarqué en mer. Chaque échantillon est géolocalisé avec précision (±0.5m) et enrichi de métadonnées environnementales (température, pH, salinité).</p>
+              </div>
+            </div>
+
+            <div class="ocp-phase">
+              <span class="ocp-phase-number" data-i18n="ocp.how.phases.1.number">2️⃣</span>
+              <div class="ocp-phase-content">
+                <h5 class="ocp-phase-title" data-i18n="ocp.how.phases.1.title">Traitement Edge (Sur le terrain)</h5>
+                <p class="ocp-phase-text" data-i18n="ocp.how.phases.1.text">Le Raspberry Pi génère automatiquement les métadonnées, calcule un hash cryptographique (SHA-256) pour l'intégrité, chiffre les données sensibles (AES-256-GCM), puis upload vers IPFS. Total : 10-20 secondes.</p>
+              </div>
+            </div>
+
+            <div class="ocp-phase">
+              <span class="ocp-phase-number" data-i18n="ocp.how.phases.2.number">3️⃣</span>
+              <div class="ocp-phase-content">
+                <h5 class="ocp-phase-title" data-i18n="ocp.how.phases.2.title">Stockage Décentralisé (IPFS + Filecoin)</h5>
+                <p class="ocp-phase-text" data-i18n="ocp.how.phases.2.text">Les données sont stockées de manière distribuée et content-addressable (CID). Impossible à censurer, impossible à perdre. Pinning automatique sur Filecoin garantit la persistance long-terme (180 jours minimum, renouvelable).</p>
+              </div>
+            </div>
+
+            <div class="ocp-phase">
+              <span class="ocp-phase-number" data-i18n="ocp.how.phases.3.number">4️⃣</span>
+              <div class="ocp-phase-content">
+                <h5 class="ocp-phase-title" data-i18n="ocp.how.phases.3.title">Traçabilité Blockchain (Base L2)</h5>
+                <p class="ocp-phase-text" data-i18n="ocp.how.phases.3.text">Chaque échantillon est enregistré on-chain avec son CID, son hash, et une preuve zero-knowledge (Noir ZK circuits). Les smart contracts gèrent automatiquement les permissions d'accès et le benefit-sharing selon Nagoya (10-15% vers les AMPs sources). Gas ultra-faible : ~$0.20 par transaction.</p>
+              </div>
+            </div>
+
+            <div class="ocp-phase">
+              <span class="ocp-phase-number" data-i18n="ocp.how.phases.4.number">5️⃣</span>
+              <div class="ocp-phase-content">
+                <h5 class="ocp-phase-title" data-i18n="ocp.how.phases.4.title">Compute-Over-Data (Bacalhau)</h5>
+                <p class="ocp-phase-text" data-i18n="ocp.how.phases.4.text">Les chercheurs soumettent des jobs Docker qui s'exécutent DANS le réseau Bacalhau, directement sur les données IPFS. Ils reçoivent UNIQUEMENT les résultats d'analyse, jamais les données brutes. Sandboxing strict : pas d'accès réseau, pas d'écriture fichier (sauf /output).</p>
+              </div>
+            </div>
+
+            <div class="ocp-phase">
+              <span class="ocp-phase-number" data-i18n="ocp.how.phases.5.number">6️⃣</span>
+              <div class="ocp-phase-content">
+                <h5 class="ocp-phase-title" data-i18n="ocp.how.phases.5.title">Pipeline Bioinformatique</h5>
+                <p class="ocp-phase-text" data-i18n="ocp.how.phases.5.text">Assembly (Flye) → Annotation (Prokka) → Comparative genomics (BLAST, antiSMASH) → Extraction protéines → Préparation pour l'IA. Chaque étape produit un nouveau CID IPFS, traçable et versionné.</p>
+              </div>
+            </div>
+
+            <div class="ocp-phase">
+              <span class="ocp-phase-number" data-i18n="ocp.how.phases.6.number">7️⃣</span>
+              <div class="ocp-phase-content">
+                <h5 class="ocp-phase-title" data-i18n="ocp.how.phases.6.title">IA & Drug Discovery</h5>
+                <p class="ocp-phase-text" data-i18n="ocp.how.phases.6.text">AlphaFold 3 : Prédiction structure 3D (95% précision, 2-5 min, $0.50) • Virtual Screening : Docking de millions de molécules • RFdiffusion : Optimisation de novo des leads • ADMET Prediction : Propriétés drug-like, toxicité. Résultat : De l'océan au candidat-médicament en 18-24 MOIS (vs 5-10 ans traditionnellement).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Guarantees -->
+      <div class="ocp-section">
+        <h3 class="ocp-section-title" data-i18n="ocp.guarantees.title">💡 Les Garanties Techniques</h3>
+        
+        <div class="ocp-guarantees-grid">
+          <div class="ocp-guarantee-card">
+            <h4 class="ocp-guarantee-title" data-i18n="ocp.guarantees.security.title">Sécurité</h4>
+            <ul class="ocp-guarantee-list">
+              <li data-i18n="ocp.guarantees.security.items.0">Zero data leaks : Les données ne quittent JAMAIS le stockage</li>
+              <li data-i18n="ocp.guarantees.security.items.1">Encryption at-rest (AES-256) et in-transit (TLS 1.3)</li>
+              <li data-i18n="ocp.guarantees.security.items.2">Zero-Knowledge proofs : Prouver sans révéler</li>
+              <li data-i18n="ocp.guarantees.security.items.3">Audit trail immuable sur blockchain</li>
+            </ul>
+          </div>
+
+          <div class="ocp-guarantee-card">
+            <h4 class="ocp-guarantee-title" data-i18n="ocp.guarantees.performance.title">Performance</h4>
+            <ul class="ocp-guarantee-list">
+              <li data-i18n="ocp.guarantees.performance.items.0">Latency end-to-end : 10-20 secondes (collecte → blockchain)</li>
+              <li data-i18n="ocp.guarantees.performance.items.1">Compute jobs : <5s de latence, 100+ jobs concurrents</li>
+              <li data-i18n="ocp.guarantees.performance.items.2">AlphaFold : 2-5 min par protéine</li>
+              <li data-i18n="ocp.guarantees.performance.items.3">Scalabilité horizontale (ajout de nœuds Bacalhau)</li>
+            </ul>
+          </div>
+
+          <div class="ocp-guarantee-card">
+            <h4 class="ocp-guarantee-title" data-i18n="ocp.guarantees.interoperability.title">Interopérabilité</h4>
+            <ul class="ocp-guarantee-list">
+              <li data-i18n="ocp.guarantees.interoperability.items.0">Standards ouverts : Darwin Core, FASTA, GFF3, PDB, SDF</li>
+              <li data-i18n="ocp.guarantees.interoperability.items.1">APIs REST + GraphQL pour intégration</li>
+              <li data-i18n="ocp.guarantees.interoperability.items.2">Compatible avec NCBI, UniProt, GBIF</li>
+            </ul>
+          </div>
+
+          <div class="ocp-guarantee-card">
+            <h4 class="ocp-guarantee-title" data-i18n="ocp.guarantees.economy.title">Économie</h4>
+            <ul class="ocp-guarantee-list">
+              <li data-i18n="ocp.guarantees.economy.items.0">Coût collecte+séquençage+upload : ~€100 par échantillon</li>
+              <li data-i18n="ocp.guarantees.economy.items.1">Storage IPFS : €1-5/TB/an</li>
+              <li data-i18n="ocp.guarantees.economy.items.2">Compute jobs : $0.10-0.5 par analyse</li>
+              <li data-i18n="ocp.guarantees.economy.items.3">ROI : €100M-1Mds par médicament approuvé</li>
+              <li data-i18n="ocp.guarantees.economy.items.4">Nagoya : 10-15% reversés automatiquement aux AMPs sources</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact -->
+      <div class="ocp-section ocp-impact">
+        <h3 class="ocp-section-title" data-i18n="ocp.impact.title">🎯 Impact Systémique</h3>
+        <p class="ocp-impact-text" data-i18n="ocp.impact.text">Ocean Commons Protocol n'est pas qu'une infrastructure technique : c'est le maillon manquant qui rend la biodiversité marine économiquement valorisable SANS la compromettre. En combinant blockchain (traçabilité), IPFS (souveraineté des données), compute-over-data (anti-biopiraterie), et IA (accélération découvertes), nous créons pour la première fois un modèle où la CONSERVATION génère des REVENUS.</p>
+        <p class="ocp-impact-result" data-i18n="ocp.impact.result">Résultat : Les Aires Marines Protégées deviennent rentables. La recherche accélère de 100x. Les communautés côtières bénéficient directement. Et l'océan cesse d'être exploité pour devenir un partenaire économique de l'humanité.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-heading" data-i18n="experience.title">Professional Experience</h2>
+      
+      <div class="experience-list">
+        <article class="experience-item">
+          <div class="experience-visual">
+            <a href="https://www.youtube.com/watch?v=rBBSbLOICis" class="experience-media experience-media-video" aria-label="Watch Ocean Commons Protocol video">
+              <img src="https://img.youtube.com/vi/rBBSbLOICis/maxresdefault.jpg" alt="" aria-hidden="true">
+              <div class="play-icon" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="24" r="24" fill="rgba(0, 0, 0, 0.6)"/>
+                  <path d="M18 14L34 24L18 34V14Z" fill="white"/>
+                </svg>
   </div>
-  <div class="card">
-    <h2>Being generous: Oyster House</h2>
-    <p>The OH is an Outdoor food and music festival in the south of Brittany, we are a group of friend who wanna share our livestyle and values.</p>
-    <a href="https://www.youtube.com/watch?v=q7QUmGeliN8">OH preview, ENJOY!</a>
-  </div>
-  <div><iframe src="https://giphy.com/embed/8OJdqYqN1Nii3UTD6l" width="480" height="360" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div>
-  <ul>
-  </a>
-</li><li>
-  <a href="https://www.linkedin.com/in/martin-demoustier-brault-903099106/">
-    <i class="fab fa-linkedin-in"></i> Linkedin
-  </a></li>
-  <li>  <a href="https://twitter.com/Mn_Brault">
-   <i class="fab fa-twitter"></i> Twitter
- </a>
-</li>
+            </a>
+          </div>
+          <div class="experience-content">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role" data-i18n="experience.items.0.role">Founder</h3>
+                <p class="experience-company" data-i18n="experience.items.0.company">Ocean Commons Protocol</p>
+              </div>
+              <span class="experience-period" data-i18n="experience.items.0.period">April 2024 - Present</span>
+            </div>
+            <p class="experience-description" data-i18n="experience.items.0.description">Designing open and sovereign infrastructure for governance of marine genetic data.</p>
+            <ul class="experience-bullets">
+              <li data-i18n="experience.items.0.bullets.0">Designed technical architecture integrating blockchain, zero-knowledge proofs, and biological data standards</li>
+              <li data-i18n="experience.items.0.bullets.1">Secured strategic partnerships: Letter of Intent from Fondation Tara Océan, partnership discussions with Plastic Odyssey and Basecamp Research</li>
+              <li data-i18n="experience.items.0.bullets.2">Developed business plans and pitched to EU Horizon funders and private investors (€147K Letter of Intent)</li>
+              <li data-i18n="experience.items.0.bullets.3">Coordinated stakeholders across government (French Antarctic Territories), research institutions, technology partners, and NGOs</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-visual">
+            <a href="https://www.youtube.com/watch?v=gVoDHn0Yke0" class="experience-media experience-media-video" aria-label="Watch Oïkos.io video">
+              <img src="https://img.youtube.com/vi/gVoDHn0Yke0/maxresdefault.jpg" alt="" aria-hidden="true">
+              <div class="play-icon" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="24" r="24" fill="rgba(0, 0, 0, 0.6)"/>
+                  <path d="M18 14L34 24L18 34V14Z" fill="white"/>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="experience-content">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role" data-i18n="experience.items.1.role">Innovation Consultant & DAO Fund Manager</h3>
+                <p class="experience-company" data-i18n="experience.items.1.company">Oïkos.io</p>
+              </div>
+              <span class="experience-period" data-i18n="experience.items.1.period">June 2019 - Present</span>
+            </div>
+            <p class="experience-description" data-i18n="experience.items.1.description">Advise organizations on emerging technologies, business models, and strategic partnerships.</p>
+            <ul class="experience-bullets">
+              <li data-i18n="experience.items.1.bullets.0">Identify and support mission-aligned Web3 initiatives integrating tokenomics, governance, and on-chain infrastructure</li>
+              <li data-i18n="experience.items.1.bullets.1">Design strategies combining systems thinking with hands-on experience in science, Web3, and climate innovation</li>
+              <li data-i18n="experience.items.1.bullets.2">Evaluated 100+ projects, contributed to treasury strategy, due diligence, and portfolio support</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-visual">
+            <a href="https://www.youtube.com/watch?v=U1v4v1EIqEY" class="experience-media experience-media-video" aria-label="Watch Oyster House video">
+              <img src="https://img.youtube.com/vi/U1v4v1EIqEY/maxresdefault.jpg" alt="" aria-hidden="true">
+              <div class="play-icon" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="24" r="24" fill="rgba(0, 0, 0, 0.6)"/>
+                  <path d="M18 14L34 24L18 34V14Z" fill="white"/>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="experience-content">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role" data-i18n="experience.items.2.role">Music Festival Founder & President</h3>
+                <p class="experience-company" data-i18n="experience.items.2.company">Oyster House / TRMG</p>
+              </div>
+              <span class="experience-period" data-i18n="experience.items.2.period">May 2018 - Present</span>
+            </div>
+            <p class="experience-description" data-i18n="experience.items.2.description">Created outdoor food and music festival in South Brittany celebrating ocean culture, local producers, and marine conservation.</p>
+            <ul class="experience-bullets">
+              <li data-i18n="experience.items.2.bullets.0">Grew festival to 1,800+ annual participants over 7 years</li>
+              <li data-i18n="experience.items.2.bullets.1">Coordinated 20+ partner organizations (government, NGOs, research institutions, corporate sponsors)</li>
+              <li data-i18n="experience.items.2.bullets.2">Achieved financial sustainability by year three through innovative partnership and funding models</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-visual">
+            <a href="https://www.youtube.com/watch?v=KdhsbTZ5LP4" class="experience-media experience-media-video" aria-label="Watch French National Assembly video">
+              <img src="https://img.youtube.com/vi/KdhsbTZ5LP4/maxresdefault.jpg" alt="" aria-hidden="true">
+              <div class="play-icon" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="24" r="24" fill="rgba(0, 0, 0, 0.6)"/>
+                  <path d="M18 14L34 24L18 34V14Z" fill="white"/>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="experience-content">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role" data-i18n="experience.items.3.role">Parliamentary Assistant</h3>
+                <p class="experience-company" data-i18n="experience.items.3.company">French National Assembly</p>
+              </div>
+              <span class="experience-period" data-i18n="experience.items.3.period">December 2023 - April 2024</span>
+            </div>
+            <p class="experience-description" data-i18n="experience.items.3.description">Focused on strategy in conservation, fisheries, and offshore energy during pivotal moment in defining France's national maritime strategy.</p>
+            <ul class="experience-bullets">
+              <li data-i18n="experience.items.3.bullets.0">Prepared legislative analysis briefs and speaking notes for parliamentary proceedings</li>
+              <li data-i18n="experience.items.3.bullets.1">Coordinated stakeholder consultations across government ministries, industry, and research institutions</li>
+              <li data-i18n="experience.items.3.bullets.2">Structured parliamentary discussions on marine biodiversity protection and sustainable maritime development</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-visual">
+            <a href="https://www.youtube.com/watch?v=RE9ZcXjReR0" class="experience-media experience-media-video" aria-label="Watch Plastic Odyssey video">
+              <img src="https://img.youtube.com/vi/RE9ZcXjReR0/maxresdefault.jpg" alt="" aria-hidden="true">
+              <div class="play-icon" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="24" r="24" fill="rgba(0, 0, 0, 0.6)"/>
+                  <path d="M18 14L34 24L18 34V14Z" fill="white"/>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="experience-content">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role" data-i18n="experience.items.4.role">Early Team Member</h3>
+                <p class="experience-company" data-i18n="experience.items.4.company">Plastic Odyssey Expedition</p>
+              </div>
+              <span class="experience-period" data-i18n="experience.items.4.period">August 2018 - May 2019</span>
+            </div>
+            <p class="experience-description" data-i18n="experience.items.4.description">Contributed to Plastic Odyssey's mission to promote recycling and circular economy solutions fighting plastic pollution and poverty worldwide.</p>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-visual">
+            <a href="https://www.youtube.com/watch?v=-GMh4ECBDF8" class="experience-media experience-media-video" aria-label="Watch Safran IMOCA Team video">
+              <img src="https://img.youtube.com/vi/-GMh4ECBDF8/maxresdefault.jpg" alt="" aria-hidden="true">
+              <div class="play-icon" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="24" cy="24" r="24" fill="rgba(0, 0, 0, 0.6)"/>
+                  <path d="M18 14L34 24L18 34V14Z" fill="white"/>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="experience-content">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-role" data-i18n="experience.items.5.role">Sports Events Coordinator</h3>
+                <p class="experience-company" data-i18n="experience.items.5.company">Safran IMOCA Team</p>
+              </div>
+              <span class="experience-period" data-i18n="experience.items.5.period">October 2012 - November 2014</span>
+            </div>
+            <p class="experience-description" data-i18n="experience.items.5.description">Supported Safran IMOCA team during prestigious offshore sailing events such as the Route du Rhum, the transat Jacques Vabre and the Vendée Globe. Managed logistics coordination, sponsor relations, and on-site brand promotion.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section-heading" data-i18n="education.title">Education</h2>
+      
+      <div class="education-list">
+        <div class="education-item">
+          <h3 class="education-degree" data-i18n="education.items.0.degree">Master of Science in Holistic Science</h3>
+          <p class="education-school" data-i18n="education.items.0.school">Schumacher College / University of Plymouth, UK</p>
+          <p class="education-period" data-i18n="education.items.0.period">2016-2017</p>
+          <p class="education-focus" data-i18n="education.items.0.focus">Focus: Earth Systems, Biology, Complex Systems, Systems Thinking</p>
+        </div>
+
+        <div class="education-item">
+          <h3 class="education-degree" data-i18n="education.items.1.degree">Bachelor of Science in Economics</h3>
+          <p class="education-school" data-i18n="education.items.1.school">Solvay Brussels School of Economics and Management, Belgium</p>
+          <p class="education-period" data-i18n="education.items.1.period">2012-2015</p>
+        </div>
+      </div>
+
+      <div class="training">
+        <h3 class="training-title" data-i18n="education.training.title">Additional Training</h3>
+        <ul class="training-list">
+          <li data-i18n="education.training.items.0">DeSci Edu Course - Molecule & BIO (2025)</li>
+          <li data-i18n="education.training.items.1">Le Wagon 9-week Full-Stack Coding Bootcamp (2020)</li>
+          <li data-i18n="education.training.items.2">Ticket for Change Incubator Program (2020)</li>
+          <li data-i18n="education.training.items.3">Introduction to the Arctic: Climate</li>
 </ul>
 </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-heading" data-i18n="skills.title">Skills & Expertise</h2>
+      <div class="skills-list">
+        <span class="skill-item" data-i18n="skills.items.0">Strategic Innovation</span>
+        <span class="skill-item" data-i18n="skills.items.1">Project Development</span>
+        <span class="skill-item" data-i18n="skills.items.2">Partnership Development</span>
+        <span class="skill-item" data-i18n="skills.items.3">Stakeholder Coordination</span>
+        <span class="skill-item" data-i18n="skills.items.4">Ocean Conservation</span>
+        <span class="skill-item" data-i18n="skills.items.5">Marine Biodiversity</span>
+        <span class="skill-item" data-i18n="skills.items.6">Climate Finance</span>
+        <span class="skill-item" data-i18n="skills.items.7">Policy Advisory</span>
+        <span class="skill-item" data-i18n="skills.items.8">Web3 Technologies</span>
+        <span class="skill-item" data-i18n="skills.items.9">Blockchain</span>
+        <span class="skill-item" data-i18n="skills.items.10">DeSci</span>
+        <span class="skill-item" data-i18n="skills.items.11">Systems Thinking</span>
+        <span class="skill-item" data-i18n="skills.items.12">Impact Investing</span>
+        <span class="skill-item" data-i18n="skills.items.13">Grant Writing</span>
+        <span class="skill-item" data-i18n="skills.items.14">Business Planning</span>
+        <span class="skill-item" data-i18n="skills.items.15">Environmental Governance</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles -->
+  <section class="section" id="articles">
+    <div class="container">
+      <h2 class="section-heading" data-i18n="articles.title">Articles</h2>
+      <div class="articles-grid">
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/pendant-que-le-dollar-se-tokenise-leuro-bureaucratise-martin-fqete/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.0.title">Pendant que le dollar se tokenise, l'euro se bureaucratise</h3>
+            <p class="article-excerpt" data-i18n="articles.items.0.excerpt">Pendant que les États-Unis transforment leur dette en infrastructure mondiale, la BCE défend un ordre monétaire conçu pour le XXᵉ siècle.</p>
+            <span class="article-date" data-i18n="articles.items.0.date">Oct 2025</span>
+          </a>
+        </article>
+
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/lempire-du-code-comment-lam%25C3%25A9rique-transforme-sa-dette-martin-zrfxe/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.1.title">L'Empire du code : comment l'Amérique transforme sa dette en pouvoir</h3>
+            <p class="article-excerpt" data-i18n="articles.items.1.excerpt">Sous Trump, le dollar s'est réinventé en réseau planétaire — une révolution silencieuse à la croisée de la finance, de la technologie et de la géopolitique.</p>
+            <span class="article-date" data-i18n="articles.items.1.date">Oct 2025</span>
+          </a>
+        </article>
+
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/why-capital-longer-builds-future-how-science-can-rise-martin-brault-gjjmf/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.2.title">Why Capital No Longer Builds the Future — and How Science Can Rise Again</h3>
+            <p class="article-excerpt" data-i18n="articles.items.2.excerpt">From patrons to protocols: reclaiming the soul of scientific progress in an age of inequality, institutional drift, and technological disruption.</p>
+            <span class="article-date" data-i18n="articles.items.2.date">Jun 2025</span>
+          </a>
+        </article>
+
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/quand-la-nature-parle-edna-satellites-capteurs-et-pour-martin-brault-jtcpc/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.3.title">Quand la nature parle : eDNA, satellites, capteurs et blockchain pour demander justice écologique</h3>
+            <p class="article-excerpt" data-i18n="articles.items.3.excerpt">Vers une nouvelle infrastructure de preuve pour évaluer et réparer les impacts humains sur le vivant.</p>
+            <span class="article-date" data-i18n="articles.items.3.date">Apr 2025</span>
+          </a>
+        </article>
+
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/genomic-plundering-oceans-towards-technological-legal-martin-brault-lewue/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.4.title">Genomic Plundering of the Oceans: Towards a Technological and Legal Revolution</h3>
+            <p class="article-excerpt" data-i18n="articles.items.4.excerpt">The ocean is a vast, largely unexplored frontier teeming with genetic resources that could revolutionize medicine, biotechnology, and conservation.</p>
+            <span class="article-date" data-i18n="articles.items.4.date">Feb 2025</span>
+          </a>
+        </article>
+
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/le-pillage-g%25C3%25A9nomique-des-oc%25C3%25A9ans-vers-une-r%25C3%25A9volution-et-martin-brault-hqyve/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.5.title">Le Pillage Génomique des Océans : Vers une Révolution Technologique et Juridique</h3>
+            <p class="article-excerpt" data-i18n="articles.items.5.excerpt">L'immense richesse d'informations génétiques présentes dans les océans offre un potentiel considérable pour la médecine, la biotechnologie et la conservation.</p>
+            <span class="article-date" data-i18n="articles.items.5.date">Feb 2025</span>
+          </a>
+        </article>
+
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/public-greats-martin-brault/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.6.title">Public Greats</h3>
+            <p class="article-excerpt" data-i18n="articles.items.6.excerpt">Making Public Goods Great and how can we measure Impact: In the heart of any thriving city, there exists a myriad of public goods that shape our daily lives.</p>
+            <span class="article-date" data-i18n="articles.items.6.date">Sep 2023</span>
+          </a>
+        </article>
+
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/biodiversity-credits-beginners-guide-nature-positive-economic-brault/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.7.title">Biodiversity Credits: A Beginner's Guide to a Nature-Positive Economic Model</h3>
+            <p class="article-excerpt" data-i18n="articles.items.7.excerpt">As we face growing environmental challenges, it's essential to explore innovative solutions that protect our planet's biodiversity.</p>
+            <span class="article-date" data-i18n="articles.items.7.date">Apr 2023</span>
+          </a>
+        </article>
+
+        <article class="article-card">
+          <a href="https://www.linkedin.com/pulse/unleashing-power-nature-based-currency-path-growth-martin-brault/" target="_blank" rel="noopener noreferrer" class="article-link">
+            <h3 class="article-title" data-i18n="articles.items.8.title">Unleashing the Power of Nature-Based Currency: A Path to Sustainable Growth and Empowerment</h3>
+            <p class="article-excerpt" data-i18n="articles.items.8.excerpt">The world is grappling with the challenges posed by climate change and environmental degradation. Despite our best efforts, traditional approaches have fallen short.</p>
+            <span class="article-date" data-i18n="articles.items.8.date">Apr 2023</span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages -->
+  <section class="section" id="languages">
+    <div class="container">
+      <h2 class="section-heading" data-i18n="languages.title">Languages</h2>
+      <div class="languages-list">
+        <span class="language-item" data-i18n="languages.items.0">French (Native)</span>
+        <span class="language-item" data-i18n="languages.items.1">English (Fluent)</span>
+        <span class="language-item" data-i18n="languages.items.2">Spanish (Working Knowledge)</span>
+        <span class="language-item" data-i18n="languages.items.3">Portuguese (Working Knowledge)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-contact" id="contact">
+    <div class="container">
+      <h2 class="section-heading" data-i18n="contact.title">Contact</h2>
+      <div class="contact-info">
+        <a href="mailto:martin.brault@icloud.com" class="contact-link" data-i18n="hero.email">martin.brault@icloud.com</a>
+        <a href="tel:+33783029124" class="contact-link" data-i18n="hero.phone">+33 7 83 02 91 24</a>
+        <p class="contact-location" data-i18n="hero.location">Carnac, Bretagne, France</p>
+      </div>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/martin-demoustier-brault-903099106/" class="social-link" target="_blank" rel="noopener noreferrer" data-i18n="social.linkedin">LinkedIn</a>
+        <a href="https://twitter.com/Mn_Brault" class="social-link" target="_blank" rel="noopener noreferrer" data-i18n="social.twitter">Twitter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text" data-i18n="footer.text">© 2025 Martin Demoustier-Brault</p>
+    </div>
+  </footer>
+
+  <!-- Video Modal -->
+  <div id="video-modal" class="video-modal" aria-hidden="true">
+    <div class="video-modal-overlay"></div>
+    <div class="video-modal-content">
+      <button class="video-modal-close" aria-label="Close video">&times;</button>
+      <div class="video-modal-iframe-container">
+        <iframe id="video-iframe" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href === '#') return;
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if (target) {
+          const headerOffset = 80;
+          const elementPosition = target.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Header scroll effect
+    const header = document.querySelector('.header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.add('header-scrolled');
+      } else {
+        header.classList.remove('header-scrolled');
+      }
+    });
+
+    // Video Modal
+    const videoModal = document.getElementById('video-modal');
+    const videoIframe = document.getElementById('video-iframe');
+    const videoModalClose = document.querySelector('.video-modal-close');
+    const videoModalOverlay = document.querySelector('.video-modal-overlay');
+
+    function extractVideoId(url) {
+      const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&v=)([^#&?]*).*/;
+      const match = url.match(regExp);
+      return (match && match[2].length === 11) ? match[2] : null;
+    }
+
+    function openVideoModal(videoUrl) {
+      const videoId = extractVideoId(videoUrl);
+      if (videoId) {
+        videoIframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`;
+        videoModal.setAttribute('aria-hidden', 'false');
+        videoModal.classList.add('video-modal-open');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeVideoModal() {
+      videoIframe.src = '';
+      videoModal.setAttribute('aria-hidden', 'true');
+      videoModal.classList.remove('video-modal-open');
+      document.body.style.overflow = '';
+    }
+
+    // Open modal on video click
+    document.querySelectorAll('.experience-media-video').forEach(videoLink => {
+      videoLink.addEventListener('click', function(e) {
+        e.preventDefault();
+        const videoUrl = this.getAttribute('href');
+        openVideoModal(videoUrl);
+      });
+    });
+
+    // Close modal
+    videoModalClose.addEventListener('click', closeVideoModal);
+    videoModalOverlay.addEventListener('click', closeVideoModal);
+
+    // Close on Escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && videoModal.classList.contains('video-modal-open')) {
+        closeVideoModal();
+      }
+    });
+  </script>
 </body>
 </html>
