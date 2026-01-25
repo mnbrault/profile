@@ -1,0 +1,66 @@
+/* Design Tokens - Réutilisable pour tous les frameworks */
+
+:root {
+  /* Colors - Green Nature Palette */
+  --color-primary: #6b9080;        /* Main green (titles, accents) */
+  --color-secondary: #a4c3b2;      /* Medium green (hover borders) */
+  --color-light: #cce3de;          /* Light green (borders, separators) */
+  --color-lighter: #eaf4f4;        /* Very light green (secondary backgrounds) */
+  --color-bg: #f6fff8;             /* Main background (uniform) */
+  --color-text: #4a5d55;           /* Main text (dark green-grey) */
+  
+  /* Typography */
+  --font-system: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  --font-size-base: 16px;
+  --font-size-sm: 14px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 36px;
+  --line-height-base: 1.6;
+  --line-height-tight: 1.2;
+  --line-height-relaxed: 1.8;
+  
+  /* Spacing Scale */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-4xl: 80px;
+  --spacing-5xl: 120px;
+  
+  /* Layout */
+  --container-max-width: 1000px;
+  --border-radius: 8px;
+  --border-radius-sm: 4px;
+  --border-width: 1px;
+  --border-width-thick: 2px;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(107, 144, 128, 0.1);
+  --shadow-md: 0 4px 12px rgba(107, 144, 128, 0.15);
+  --shadow-lg: 0 6px 16px rgba(107, 144, 128, 0.2);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  
+  /* Z-index */
+  --z-header: 100;
+  --z-modal: 1000;
+  
+  /* Breakpoints (for reference, use in media queries) */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 900px;
+  --breakpoint-lg: 1200px;
+}
+
+/* Utility Classes (optionnel, pour frameworks sans CSS-in-JS) */
+.text-primary { color: var(--color-primary); }
+.text-secondary { color: var(--color-secondary); }
+.text-text { color: var(--color-text); }
+.bg-bg { background-color: var(--color-bg); }
+.bg-lighter { background-color: var(--color-lighter); }
+.border-light { border-color: var(--color-light); }

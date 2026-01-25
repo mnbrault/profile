@@ -13,6 +13,7 @@
     "about": "À propos",
     "ocp": "OCP",
     "experience": "Expérience",
+    "beyondWork": "Au-delà",
     "articles": "Articles",
     "education": "Formation",
     "contact": "Contact"
@@ -144,6 +145,7 @@
         "company": "Ocean Commons Protocol",
         "period": "Avril 2024 - Présent",
         "description": "Conception d'infrastructures ouvertes et souveraines pour la gouvernance des données génétiques marines. Projet exploratoire à l'intersection de la science ouverte, du droit international (Protocole de Nagoya, Traité BBNJ), des technologies Web3 (IPFS, preuves à divulgation nulle, smart contracts) et de la diplomatie environnementale.",
+        "narrative": "Une tentative de réponse systémique à un problème global : la gouvernance et la souveraineté des données génétiques marines. À la croisée de la science, du droit international, des infrastructures numériques et des modèles économiques régénératifs.",
         "bullets": [
           "Conception de l'architecture technique intégrant blockchain, preuves à divulgation nulle et standards de données biologiques",
           "Partenariats stratégiques sécurisés : Lettre d'intention de la Fondation Tara Océan, discussions de partenariat avec Plastic Odyssey et Basecamp Research",
@@ -156,6 +158,7 @@
         "company": "Oïkos.io",
         "period": "Juin 2019 - Présent",
         "description": "Conseil aux organisations sur les technologies émergentes, modèles économiques et partenariats stratégiques. Repérage et évaluation de projets Web3 à fort impact traitant du climat, de la biodiversité et des défis sociaux. Fondation d'une coopérative numérique connectant l'agriculture régénérative aux marchés du carbone et de la biodiversité.",
+        "narrative": "Exploration de nouveaux modèles de financement pour la science, l'innovation et l'impact environnemental. Relier capital, communautés et recherche dans des structures plus ouvertes et transparentes.",
         "bullets": [
           "Identification et soutien d'initiatives Web3 alignées avec la mission intégrant tokenomics, gouvernance et infrastructure on-chain",
           "Conception de stratégies combinant pensée systémique avec expérience pratique en science, Web3 et innovation climatique",
@@ -167,6 +170,7 @@
         "company": "Oyster House / TRMG",
         "period": "Mai 2018 - Présent",
         "description": "Création d'un festival de musique et gastronomie en plein air dans le Sud de la Bretagne célébrant la culture océanique, les producteurs locaux et la conservation marine. Bâti sur la conviction que l'art est un outil puissant pour changer les perceptions et inspirer des comportements durables.",
+        "narrative": "Un festival comme écosystème vivant : culture, partenariats, logistique et public réunis dans un même lieu. Une expérience de production réelle, de coordination humaine et de création de valeur sur le terrain.",
         "bullets": [
           "Croissance du festival à plus de 1 800 participants annuels sur 7 ans",
           "Coordination de plus de 20 organisations partenaires (gouvernement, ONG, institutions de recherche, sponsors corporatifs)",
@@ -178,6 +182,7 @@
         "company": "Assemblée Nationale Française",
         "period": "Décembre 2023 - Avril 2024",
         "description": "Focus sur la stratégie en conservation, pêcheries et énergie offshore pendant un moment pivot dans la définition de la stratégie maritime nationale de la France.",
+        "narrative": "Découverte du fonctionnement interne des institutions et de la fabrication de la décision publique. Comprendre les dynamiques politiques, réglementaires et humaines derrière les politiques publiques.",
         "bullets": [
           "Préparation de notes d'analyse législative et de notes de discours pour les procédures parlementaires",
           "Coordination de consultations avec les parties prenantes à travers les ministères gouvernementaux, l'industrie et les institutions de recherche",
@@ -188,13 +193,65 @@
         "role": "Membre de l'Équipe Initiale",
         "company": "Plastic Odyssey Expedition",
         "period": "Août 2018 - Mai 2019",
-        "description": "Contribution à la mission de Plastic Odyssey de promouvoir le recyclage et les solutions d'économie circulaire luttant contre la pollution plastique et la pauvreté dans le monde."
+        "description": "Contribution à la mission de Plastic Odyssey de promouvoir le recyclage et les solutions d'économie circulaire luttant contre la pollution plastique et la pauvreté dans le monde.",
+        "narrative": "Une immersion concrète dans les enjeux environnementaux à l'échelle mondiale, depuis le terrain et les ports. Comprendre comment la technologie, la pédagogie et l'action locale peuvent se rencontrer."
+      },
+      {
+        "role": "Ambassadeur Jeunesse",
+        "company": "Commission Européenne",
+        "period": "Mars 2019",
+        "description": "Dans le cadre institutionnel d'Horizon 2020 et du dialogue océanique mené par Marina et ResponSEAble. Ambassadeur professionnel jeunesse représentant différents secteurs, de divers pays européens, rassemblés aux Ocean Dialogues pour aborder des questions avec des experts marins, chercheurs et décideurs politiques plus expérimentés.",
+        "narrative": "Un pont entre les perspectives jeunesse et la prise de décision institutionnelle. Contribution à des solutions pratiques et identification des pré-conditions pour une mise en œuvre efficace, incluses dans le Manifeste."
       },
       {
         "role": "Coordinateur d'Événements Sportifs",
         "company": "Safran IMOCA Team",
         "period": "Octobre 2012 - Novembre 2014",
-        "description": "Soutien à l'équipe Safran IMOCA pendant les prestigieux événements de voile offshore tels que la Route du Rhum, la transat Jacques Vabre et le Vendée Globe. Gestion de la coordination logistique, relations avec les sponsors et promotion de la marque sur site."
+        "description": "Soutien à l'équipe Safran IMOCA pendant les prestigieux événements de voile offshore tels que la Route du Rhum, la transat Jacques Vabre et le Vendée Globe. Gestion de la coordination logistique, relations avec les sponsors et promotion de la marque sur site.",
+        "narrative": "Grands événements internationaux comme le Vendée Globe, au cœur des bateaux à voile les plus innovants au monde. Transmission des enjeux technologiques et humains de la course au large auprès du public, des partenaires et des VIP."
+      }
+    ]
+  },
+  "beyondWork": {
+    "title": "Au-delà du Travail",
+    "introLine1": "La mer et la montagne comme écoles de rigueur, de lucidité et de décision sous contrainte.",
+    "introLine2": "Des engagements de long terme où la performance repose sur la préparation, l'équipe et la capacité à tenir dans l'incertitude.",
+    "learningFramework": {
+      "title": "Ce que ces expériences m'ont appris :",
+      "points": [
+        "La compétition comme cadre d'exigence — le one design et la course imposent l'équité matérielle : seule la préparation, la stratégie et l'exécution font la différence.",
+        "L'effort long et la rigueur — montagne et offshore enseignent la discipline quotidienne, la gestion de l'énergie et la lucidité dans la durée.",
+        "Le dépassement et le collectif — tenir dans l'incertitude, accepter la contrainte, décider ensemble quand le réel impose ses règles."
+      ]
+    },
+    "achievements": [
+      {
+        "title": "Ascension du Mont Kilimanjaro",
+        "year": "2018"
+      },
+      {
+        "title": "GR20 parcouru en 8 jours",
+        "year": "2024"
+      },
+      {
+        "title": "Équipe de Bretagne Voile Jeune",
+        "details": "Championnats de France & du Monde — 293 One Design & RS:X 8.5",
+        "period": "2006–2011"
+      },
+      {
+        "title": "Double Champion d'Europe — Maxi Serie 3",
+        "details": "Kallima, Swan 82",
+        "period": "2024–2025"
+      },
+      {
+        "title": "RORC Caribbean 600",
+        "details": "Spirit of Malouen, Wally 107 — 2ème place",
+        "year": "2024"
+      },
+      {
+        "title": "Rolex Middle Sea Race",
+        "details": "Spirit of Malouen, Wally 107 — course non terminée suite à avarie feu et voie d'eau, le bateau a été sauvé",
+        "year": "2024"
       }
     ]
   },
@@ -216,10 +273,42 @@
     "training": {
       "title": "Formation Complémentaire",
       "items": [
-        "DeSci Edu Course - Molecule & BIO (2025)",
-        "Le Wagon 9-week Full-Stack Coding Bootcamp (2020)",
-        "Ticket for Change Incubator Program (2020)",
-        "Introduction to the Arctic: Climate"
+        {
+          "title": "DeSci Edu Course - Molecule & BIO",
+          "description": "Formation en science décentralisée et biotechnologie",
+          "year": "2025"
+        },
+        {
+          "title": "Le Wagon — Bootcamp Développement Web Full-Stack",
+          "duration": "9 semaines",
+          "description": "Fondamentaux en développement logiciel, architecture web et pensée orientée produit",
+          "year": "2020"
+        },
+        {
+          "title": "Ticket for Change Incubator Program",
+          "description": "Entrepreneuriat social et innovation à impact",
+          "year": "2020"
+        },
+        {
+          "title": "HEC Paris (via Coursera) — Développer ses Compétences de Leadership",
+          "description": "Leadership, prise de décision et dynamiques organisationnelles",
+          "year": "2016"
+        },
+        {
+          "title": "ESSEC Business School (via Coursera) — Créer une Entreprise Sociale",
+          "description": "Entrepreneuriat social, modèles économiques à impact",
+          "year": "2016"
+        },
+        {
+          "title": "ESCP Business School (via Coursera) — Comprendre l'Écologie pour une Économie Innovante",
+          "description": "Écologie, systèmes économiques et innovation",
+          "year": "2016"
+        },
+        {
+          "title": "University of Alberta (via Coursera) — Introduction à l'Arctique : Climat",
+          "description": "Systèmes climatiques, écosystèmes arctiques et impacts globaux",
+          "year": "2016"
+        }
       ]
     }
   },

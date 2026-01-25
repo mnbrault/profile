@@ -13,6 +13,7 @@
     "about": "About",
     "ocp": "OCP",
     "experience": "Experience",
+    "beyondWork": "Beyond",
     "articles": "Articles",
     "education": "Education",
     "contact": "Contact"
@@ -144,6 +145,7 @@
         "company": "Ocean Commons Protocol",
         "period": "April 2020 - Present",
         "description": "Designing open and sovereign infrastructure for governance of marine genetic data. Exploratory project at intersection of open science, international law (Nagoya Protocol, BBNJ Treaty), Web3 technologies (IPFS, zero-knowledge proofs, smart contracts), and environmental diplomacy.",
+        "narrative": "A systemic response to a global challenge: governance and sovereignty of marine genetic data. At the intersection of science, international law, digital infrastructure and regenerative economic models.",
         "bullets": [
           "Designed technical architecture integrating blockchain, zero-knowledge proofs, and biological data standards",
           "Secured strategic partnerships: Letter of Intent from Fondation Tara Océan, partnership discussions with Plastic Odyssey and Basecamp Research",
@@ -156,6 +158,7 @@
         "company": "Oïkos.io",
         "period": "June 2019 - Present",
         "description": "Advise organizations on emerging technologies, business models, and strategic partnerships. Scout and evaluate high-impact Web3 projects tackling climate, biodiversity, and social challenges. Founded digital cooperative connecting regenerative agriculture to carbon and biodiversity markets.",
+        "narrative": "Exploring new funding models for science, innovation and environmental impact. Connecting capital, communities and research through more open and transparent structures.",
         "bullets": [
           "Identify and support mission-aligned Web3 initiatives integrating tokenomics, governance, and on-chain infrastructure",
           "Design strategies combining systems thinking with hands-on experience in science, Web3, and climate innovation",
@@ -167,6 +170,7 @@
         "company": "Oyster House / TRMG",
         "period": "May 2018 - Present",
         "description": "Created outdoor food and music festival in South Brittany celebrating ocean culture, local producers, and marine conservation. Built on belief that art is powerful tool to shift perception and inspire sustainable behaviors.",
+        "narrative": "A festival as a living ecosystem: culture, partnerships, logistics and audience converging in one place. A hands-on experience in production, human coordination and real-world value creation.",
         "bullets": [
           "Grew festival to 1,800+ annual participants over 7 years",
           "Coordinated 20+ partner organizations (government, NGOs, research institutions, corporate sponsors)",
@@ -178,6 +182,7 @@
         "company": "French National Assembly",
         "period": "December 2023 - April 2024",
         "description": "Focused on strategy in conservation, fisheries, and offshore energy during pivotal moment in defining France's national maritime strategy.",
+        "narrative": "An inside view of public institutions and how political decisions are shaped. Understanding the political, regulatory and human dynamics behind public policy.",
         "bullets": [
           "Prepared legislative analysis briefs and speaking notes for parliamentary proceedings",
           "Coordinated stakeholder consultations across government ministries, industry, and research institutions",
@@ -188,13 +193,65 @@
         "role": "Early Team Member",
         "company": "Plastic Odyssey Expedition",
         "period": "August 2018 - May 2019",
-        "description": "Contributed to Plastic Odyssey's mission to promote recycling and circular economy solutions fighting plastic pollution and poverty worldwide."
+        "description": "Contributed to Plastic Odyssey's mission to promote recycling and circular economy solutions fighting plastic pollution and poverty worldwide.",
+        "narrative": "A hands-on immersion into global environmental challenges, from ports and field operations. Understanding how technology, education and local action can converge."
+      },
+      {
+        "role": "Youth Ambassador",
+        "company": "European Commission",
+        "period": "March 2019",
+        "description": "Within the institutional framework of Horizon 2020 and the Ocean Dialogue led by Marina and ResponSEAble. Youth professional ambassador representing different sectors, from various European countries, gathered at Ocean Dialogues to tackle questions together with senior marine experts, researchers, and policymakers.",
+        "narrative": "A bridge between youth perspectives and institutional decision-making. Contributing to practical solutions and identifying pre-conditions for effective implementation, included in the Manifesto."
       },
       {
         "role": "Sports Events Coordinator",
         "company": "Safran IMOCA Team",
         "period": "October 2012 - November 2014",
-        "description": "Supported Safran IMOCA team during prestigious offshore sailing events such as the Route du Rhum, the transat Jacques Vabre and the Vendée Globe. Managed logistics coordination, sponsor relations, and on-site brand promotion."
+        "description": "Supported Safran IMOCA team during prestigious offshore sailing events such as the Route du Rhum, the transat Jacques Vabre and the Vendée Globe. Managed logistics coordination, sponsor relations, and on-site brand promotion.",
+        "narrative": "Large-scale international events such as the Vendée Globe, at the heart of the world's most innovative sailing yachts. Translating complex technological and human challenges of offshore racing to the public, partners and VIP audiences."
+      }
+    ]
+  },
+  "beyondWork": {
+    "title": "Beyond Work",
+    "introLine1": "The sea and the mountains as schools of discipline, clarity and decision-making under constraint.",
+    "introLine2": "Long-term commitments where performance relies on preparation, teamwork and the ability to operate in uncertainty.",
+    "learningFramework": {
+      "title": "What these experiences taught me:",
+      "points": [
+        "Competition as a framework for excellence — one design racing removes material advantage; only preparation, strategy and execution matter.",
+        "Long-term effort and rigor — mountains and offshore sailing demand discipline, energy management and sustained clarity.",
+        "Pushing limits through collective action — operating under constraint, accepting uncertainty and making decisions together when reality sets the rules."
+      ]
+    },
+    "achievements": [
+      {
+        "title": "Mount Kilimanjaro ascent",
+        "year": "2018"
+      },
+      {
+        "title": "GR20 completed in 8 days",
+        "year": "2024"
+      },
+      {
+        "title": "Brittany Youth Sailing Team",
+        "details": "French & World Championships — 293 One Design & RS:X 8.5",
+        "period": "2006–2011"
+      },
+      {
+        "title": "Two-time European Champion — Maxi Serie 3",
+        "details": "Kallima, Swan 82",
+        "period": "2024–2025"
+      },
+      {
+        "title": "RORC Caribbean 600",
+        "details": "Spirit of Malouen, Wally 107 — 2nd place",
+        "year": "2024"
+      },
+      {
+        "title": "Rolex Middle Sea Race",
+        "details": "Spirit of Malouen, Wally 107 — race uncompleted due to onboard fire and flooding, the boat was saved",
+        "year": "2024"
       }
     ]
   },
@@ -216,10 +273,42 @@
     "training": {
       "title": "Additional Training",
       "items": [
-        "DeSci Edu Course - Molecule & BIO (2025)",
-        "Le Wagon 9-week Full-Stack Coding Bootcamp (2020)",
-        "Ticket for Change Incubator Program (2020)",
-        "Introduction to the Arctic: Climate"
+        {
+          "title": "DeSci Edu Course - Molecule & BIO",
+          "description": "Decentralized Science education and biotechnology",
+          "year": "2025"
+        },
+        {
+          "title": "Le Wagon — Full-Stack Web Development Bootcamp",
+          "duration": "9 weeks",
+          "description": "Foundations in software development, web architecture and product-oriented thinking",
+          "year": "2020"
+        },
+        {
+          "title": "Ticket for Change Incubator Program",
+          "description": "Social entrepreneurship and impact innovation",
+          "year": "2020"
+        },
+        {
+          "title": "HEC Paris (via Coursera) — Building Your Leadership Skills",
+          "description": "Leadership, decision-making and organizational dynamics",
+          "year": "2016"
+        },
+        {
+          "title": "ESSEC Business School (via Coursera) — Creating a Social Enterprise",
+          "description": "Social entrepreneurship, impact-driven business models",
+          "year": "2016"
+        },
+        {
+          "title": "ESCP Business School (via Coursera) — Understanding Ecology for an Innovative Economy",
+          "description": "Ecology, economic systems and innovation",
+          "year": "2016"
+        },
+        {
+          "title": "University of Alberta (via Coursera) — Introduction to the Arctic: Climate",
+          "description": "Climate systems, Arctic ecosystems and global impacts",
+          "year": "2016"
+        }
       ]
     }
   },
